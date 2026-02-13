@@ -1,0 +1,2 @@
+# looptools_ToPu_custom
+looptoolsを使いやすいようにカスタムしています。
